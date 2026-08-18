@@ -1,3 +1,5 @@
+
+
 # Guide to setup conventional commits in 3 steps.
 
 ## What does conventional commits do?
@@ -156,7 +158,7 @@ echo "npx --no -- commitlint --edit ${1}" > .husky/commit-msg
 3. Configure commitlint to use conventional config.
 
 ```bash
-echo "export default { extends: ['@commitlint/config-conventional'] };" > commitlint.config.js
+echo "module.exports = { extends: ['@commitlint/config-conventional'] };" > commitlint.config.js
 ```
 
 this will create **commitlint.config.js**:
@@ -188,7 +190,7 @@ echo "pnpm dlx commitlint --edit ${1}" > .husky/commit-msg
 3. Configure commitlint to use conventional config.
 
 ```bash
-echo "export default { extends: ['@commitlint/config-conventional'] };" > commitlint.config.js
+echo "module.exports = { extends: ['@commitlint/config-conventional'] };" > commitlint.config.js
 ```
 
 this will create **commitlint.config.js**:
